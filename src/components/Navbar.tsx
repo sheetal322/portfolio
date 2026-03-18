@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Menu, X, Github, Linkedin, Twitter } from "lucide-react";
+import { personalInfo } from "../data/portfolioData";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -71,7 +72,7 @@ const Navbar = () => {
           {/* Social Links */}
           <div className="hidden md:flex items-center space-x-4">
             <a
-              href="https://github.com/johndoe"
+              href={personalInfo.github}
               target="_blank"
               rel="noopener noreferrer"
               className={`hover:text-primary-400 transition-colors ${
@@ -81,7 +82,7 @@ const Navbar = () => {
               <Github size={20} />
             </a>
             <a
-              href="https://linkedin.com/in/johndoe"
+              href={personalInfo.linkedin}
               target="_blank"
               rel="noopener noreferrer"
               className={`hover:text-primary-400 transition-colors ${
@@ -89,16 +90,6 @@ const Navbar = () => {
               }`}
             >
               <Linkedin size={20} />
-            </a>
-            <a
-              href="https://twitter.com/johndoe"
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`hover:text-primary-400 transition-colors ${
-                scrolled ? "text-gray-700" : "text-white"
-              }`}
-            >
-              <Twitter size={20} />
             </a>
           </div>
 

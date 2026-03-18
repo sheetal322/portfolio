@@ -31,5 +31,4 @@ export interface PersonalInfo {
   about: string;
   github: string;
   linkedin: string;
-  twitter: string;
 }

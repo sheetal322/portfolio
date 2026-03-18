@@ -95,7 +95,6 @@ export const personalInfo: PersonalInfo = {
   about: `I am a coding enthusiast who enjoys turning complex problems into simple, efficient solutions and building products that are fast, reliable, and user-friendly. 
     I'm passionate about creating efficient, scalable solutions that solve real-world problems. My journey in software development has
     taught me the importance of clean code, user-centric design, and continuous learning.`,
-  github: "https://github.com/sheetalgaur",
+  github: "https://github.com/sheetal322",
   linkedin: "https://linkedin.com/in/sheetalgaur",
-  twitter: "https://twitter.com/sheetalgaur",
 };
