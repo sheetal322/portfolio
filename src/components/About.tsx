@@ -19,7 +19,7 @@ const About = () => {
               <h4 className="font-semibold text-gray-900 mb-3">Experience</h4>
               <div className="space-y-2 text-sm text-gray-600">
                 <p>
-                  <span className="font-medium">Years:</span> 2+
+                  <span className="font-medium">Years:</span> 3+
                 </p>
               </div>
             </div>
