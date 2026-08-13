@@ -58,7 +58,7 @@ export const experiences: Experience[] = [
     company: "Bright Roots Software Solutions Pvt. Ltd.",
     location: "Mohali, India",
     startDate: "July 2023",
-    endDate: "Dec 2021",
+    endDate: "August 2023",
     description: [
       "Developed and implemented RESTful APIs, integrating them with databases, and creating dynamic front-end pages.",
       "Demonstrated proficiency in Node Js, SQL, and HTML/CSS, along with expertise in Bootstrap and React.js.",
